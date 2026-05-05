@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<head>
+    <!-- RESPONSIVE DESIGN-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <!-- LINK CSS FILE -->
+    <link rel="stylesheet" href="PROJECT.css">
+
+    <title>EXPENSE TRACKER</title>
+</head>
+
+<body>
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+        
+        <!-- APP TITLE-->
+        <h1><u><center>MONEY MATE</center></u></h1>
+
+        <!-- BALANCE SECTION -->
+        <div class="balance_container">
+            <h3>CURRENT BALANCE💰</h3>
+
+            <!-- TOTAL BALANCE -->
+            <h4 id="balance">RS.0</h4>
+
+            <!-- PROFIT/LOSS MESSAGE -->
+            <p id="message"></p>
+        </div>
+
+        <!-- INCOME AND EXPENSE SECTION-->
+        <div class="income_expense_container">
+
+            <!-- INCOME SECTION-->
+            <div>
+                <h3>INCOME📈</h3>
+                <p id="money-plus" class="money plus">RS.0</p>
+            </div>
+            
+            <!-- EXPENSE SECTION-->
+            <div>
+                <h3>EXPENSE📉</h3>
+                <p id="money-minus" class="money minus">RS.0</p>
+            </div>
+
+        </div>
+
+        <!-- TRANSACTION FORM SECTION -->
+        <h2><center> TRANSACTION</center></h2>
+
+        <!-- ADD TRANSACTION -->
+        <form id="form">
+
+            <!-- INPUT TRANSACTION DETAILS-->
+            <input type="text" id="text" placeholder="Transaction Details...✍️" required><br>
+
+            <!-- INPUT AMOUNT DETAILS-->
+            <input type="number" id="amount" placeholder="Enter Your Amount (+/-)" required><br>
+
+            <!-- SUBMIT BUTTON-->
+            <button type="submit">Transaction</button>
+        </form>
+
+        <!-- HISTORY SECTION-->
+        <h3>📜HISTORY</h3>
+
+        <!-- SHOW TRANSACTION HISTORY -->
+        <ul id="list" class="list"></ul>   
+
+    </div>
+
+    <!-- LINK JS FILE-->
+    <script src="PROJECT.js"></script>
+</body>
+</html>

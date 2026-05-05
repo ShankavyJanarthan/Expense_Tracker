@@ -1,0 +1,117 @@
+/* APPLY TO ALL ELEMENTS */
+* {
+  box-sizing: border-box; 
+  font-family:'poppins',sans-serif ; 
+}
+
+
+/* BODY STYLE*/
+body{
+  display: flex; /* CENTER CONTAINER USING FLEX*/
+  justify-content: center;
+  background-image: url("https://static.vecteezy.com/system/resources/previews/014/462/169/original/economy-and-finance-background-financial-business-statistics-with-candlesticks-and-bar-chart-vector.jpg"); /* Background image */
+}
+
+/* HEADINS STYLE */
+h1,h2{
+  font-family: algerian;
+  color: rgb(6, 6, 75); 
+}
+
+h3{
+  color:rgb(6, 6, 75); ;
+}
+
+/* MAIN CONTAINER STYLE*/
+.container{
+  background-color: rgb(225, 228, 231); 
+  border-radius: 10px; 
+  padding: 20px; 
+  margin: 30px; 
+  border: double rgb(6, 6, 75); 
+  border-width: 10px;
+  width: 100%;
+  max-width: 400px; /* MAX WIDTH BOBILE LOOKS*/
+  box-shadow: rgba(0,0,0,0.2);
+}
+
+/* BALANCE SECTION STYLE */
+.balance_container{
+  margin: 20px;
+  padding: 15px 20px;
+  text-align: center; 
+  border: solid rgb(6, 6, 75);
+  border-radius: 12px;
+}
+
+/*INCOME AND EXPENSE SECTION STYLE*/
+.income_expense_container{
+  display: flex; /* Side by side layout */
+  justify-content: space-between;
+  padding: 15px 20px;
+  border: dotted rgb(6, 6, 75);
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.income_expense_container div{
+  text-align: center;
+  flex: 1;
+}
+/*INCOME SECTION*/
+.money.plus {
+  color: green;
+}
+
+/* EXPENSE SECTION*/
+.money.minus {
+  color: red;
+}
+
+/*TRANSACTION SECTION*/
+form input, form button {
+  width: 100%; 
+  padding: 5px;
+  margin: 2px;
+}
+
+/* BUTTON STYLE*/
+button {
+  background-color: rgb(6, 6, 75); 
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+/* REMOVE TRANSACTION DETAILS*/
+.list {
+  list-style: none;
+}
+
+
+.list li {
+  padding: 10px;
+  margin: 10px;
+  display: flex; /* Align text & amount */
+  justify-content: space-between;
+  border-right: 5px solid; /* Color indicator */
+  position: relative;
+}
+
+/*GREEN BORDER FOR INCOME*/
+.list li.plus {
+  border-right-color: green;
+}
+
+/* RED BORDER FOR EXPENSE*/
+.list li.minus {
+  border-right-color: red;
+}
+
+/* DELETE BUTTON STYLE */
+.delete-button {
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 3px;
+}
